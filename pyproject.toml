@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-goodput-check"
+version = "0.1.0"
+description = "Zero-dependency CLI to benchmark LLM task accuracy, TTFT/E2E tail latency, and Goodput under an explicit accuracy-drop gate."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "zhitengqiu" }]
+keywords = ["llm", "benchmark", "goodput", "latency", "evaluation", "fde"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+llm-goodput-check = "llm_goodput_check.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["llm_goodput_check*"]

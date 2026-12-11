@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+<rect x="0" y="0" width="1200" height="560" fill="#0b1220" />
+<text x="36" y="44" fill="#f8fafc" font-size="24" font-weight="800">LLM Goodput &amp; Accuracy-Floor Benchmark</text>
+<text x="36" y="72" fill="#94a3b8" font-size="13.5">Goodput = Correct &amp; Within SLA (&lt;=450ms) req/s  |  Quality Floor: max -1.0 pp drop vs. baseline  |  Concurrency: c=4</text>
+<rect x="36" y="96" width="360" height="356" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5" />
+<text x="54" y="124" fill="#f8fafc" font-size="16" font-weight="700">Goodput (Valid &amp; On-Time)</text>
+<text x="378" y="124" text-anchor="end" fill="#94a3b8" font-size="12">req/s (higher = better)</text>
+<line x1="82" y1="382.0" x2="374" y2="382.0" stroke="#1e293b" stroke-width="1" />
+<text x="74" y="386.0" text-anchor="end" fill="#64748b" font-size="11">0</text>
+<line x1="82" y1="266.0" x2="374" y2="266.0" stroke="#1e293b" stroke-width="1" />
+<text x="74" y="270.0" text-anchor="end" fill="#64748b" font-size="11">13</text>
+<line x1="82" y1="150.0" x2="374" y2="150.0" stroke="#1e293b" stroke-width="1" />
+<text x="74" y="154.0" text-anchor="end" fill="#64748b" font-size="11">26</text>
+<rect x="103.4" y="370.8" width="54.5" height="11.2" rx="5" fill="#38bdf8" />
+<text x="130.7" y="363.8" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">1.2</text>
+<text x="130.7" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">baseline</text>
+<rect x="105.7" y="411" width="50" height="18" rx="4" fill="#334155" />
+<text x="130.7" y="423.5" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">BASE</text>
+<rect x="200.7" y="282.5" width="54.5" height="99.5" rx="5" fill="#ef4444" />
+<text x="228.0" y="275.5" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">11.0</text>
+<text x="228.0" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">fast-unsafe</text>
+<rect x="197.0" y="411" width="62" height="18" rx="4" fill="#7f1d1d" />
+<text x="228.0" y="423.5" text-anchor="middle" fill="#fca5a5" font-size="10" font-weight="700">REJECTED</text>
+<rect x="298.1" y="191.8" width="54.5" height="190.2" rx="5" fill="#22c55e" />
+<text x="325.3" y="184.8" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">21.0</text>
+<text x="325.3" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">harness-opt</text>
+<rect x="300.3" y="411" width="50" height="18" rx="4" fill="#14532d" />
+<text x="325.3" y="423.5" text-anchor="middle" fill="#4ade80" font-size="10" font-weight="700">PASS</text>
+<rect x="420" y="96" width="360" height="356" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5" />
+<text x="438" y="124" fill="#f8fafc" font-size="16" font-weight="700">E2E p95 Tail Latency</text>
+<text x="762" y="124" text-anchor="end" fill="#94a3b8" font-size="12">ms (lower = better)</text>
+<line x1="466" y1="382.0" x2="758" y2="382.0" stroke="#1e293b" stroke-width="1" />
+<text x="458" y="386.0" text-anchor="end" fill="#64748b" font-size="11">0</text>
+<line x1="466" y1="266.0" x2="758" y2="266.0" stroke="#1e293b" stroke-width="1" />
+<text x="458" y="270.0" text-anchor="end" fill="#64748b" font-size="11">514</text>
+<line x1="466" y1="150.0" x2="758" y2="150.0" stroke="#1e293b" stroke-width="1" />
+<text x="458" y="154.0" text-anchor="end" fill="#64748b" font-size="11">1028</text>
+<rect x="487.4" y="185.4" width="54.5" height="196.6" rx="5" fill="#38bdf8" />
+<text x="514.7" y="178.4" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">871.3</text>
+<text x="514.7" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">baseline</text>
+<rect x="489.7" y="411" width="50" height="18" rx="4" fill="#334155" />
+<text x="514.7" y="423.5" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">BASE</text>
+<rect x="584.7" y="334.2" width="54.5" height="47.8" rx="5" fill="#ef4444" />
+<text x="612.0" y="327.2" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">211.9</text>
+<text x="612.0" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">fast-unsafe</text>
+<rect x="581.0" y="411" width="62" height="18" rx="4" fill="#7f1d1d" />
+<text x="612.0" y="423.5" text-anchor="middle" fill="#fca5a5" font-size="10" font-weight="700">REJECTED</text>
+<rect x="682.1" y="339.1" width="54.5" height="42.9" rx="5" fill="#22c55e" />
+<text x="709.3" y="332.1" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">190.3</text>
+<text x="709.3" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">harness-opt</text>
+<rect x="684.3" y="411" width="50" height="18" rx="4" fill="#14532d" />
+<text x="709.3" y="423.5" text-anchor="middle" fill="#4ade80" font-size="10" font-weight="700">PASS</text>
+<line x1="466" y1="280.5" x2="758" y2="280.5" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,4" />
+<rect x="679.0" y="260.5" width="77" height="17" rx="4" fill="#0b1220" fill-opacity="0.92" stroke="#f59e0b" stroke-width="1" />
+<text x="717.5" y="272.7" text-anchor="middle" fill="#f59e0b" font-size="10.5" font-weight="700">SLA 450ms</text>
+<rect x="804" y="96" width="360" height="356" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5" />
+<text x="822" y="124" fill="#f8fafc" font-size="16" font-weight="700">Task Accuracy</text>
+<text x="1146" y="124" text-anchor="end" fill="#94a3b8" font-size="12">% (zero-based scale)</text>
+<line x1="850" y1="382.0" x2="1142" y2="382.0" stroke="#1e293b" stroke-width="1" />
+<text x="842" y="386.0" text-anchor="end" fill="#64748b" font-size="11">0</text>
+<line x1="850" y1="266.0" x2="1142" y2="266.0" stroke="#1e293b" stroke-width="1" />
+<text x="842" y="270.0" text-anchor="end" fill="#64748b" font-size="11">57</text>
+<line x1="850" y1="150.0" x2="1142" y2="150.0" stroke="#1e293b" stroke-width="1" />
+<text x="842" y="154.0" text-anchor="end" fill="#64748b" font-size="11">114</text>
+<rect x="871.4" y="212.4" width="54.5" height="169.6" rx="5" fill="#38bdf8" />
+<text x="898.7" y="205.4" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">83.3</text>
+<text x="898.7" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">baseline</text>
+<rect x="873.7" y="411" width="50" height="18" rx="4" fill="#334155" />
+<text x="898.7" y="423.5" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">BASE</text>
+<rect x="968.7" y="263.3" width="54.5" height="118.7" rx="5" fill="#ef4444" />
+<text x="996.0" y="256.3" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">58.3</text>
+<text x="996.0" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">fast-unsafe</text>
+<rect x="965.0" y="411" width="62" height="18" rx="4" fill="#7f1d1d" />
+<text x="996.0" y="423.5" text-anchor="middle" fill="#fca5a5" font-size="10" font-weight="700">REJECTED</text>
+<rect x="1066.1" y="178.5" width="54.5" height="203.5" rx="5" fill="#22c55e" />
+<text x="1093.3" y="171.5" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700">100.0</text>
+<text x="1093.3" y="402" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">harness-opt</text>
+<rect x="1068.3" y="411" width="50" height="18" rx="4" fill="#14532d" />
+<text x="1093.3" y="423.5" text-anchor="middle" fill="#4ade80" font-size="10" font-weight="700">PASS</text>
+<line x1="850" y1="214.5" x2="1142" y2="214.5" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,4" />
+<rect x="1021.0" y="194.5" width="119" height="17" rx="4" fill="#0b1220" fill-opacity="0.92" stroke="#ef4444" stroke-width="1" />
+<text x="1080.5" y="206.7" text-anchor="middle" fill="#ef4444" font-size="10.5" font-weight="700">Acc Floor 82.3%</text>
+<rect x="36" y="472" width="1128" height="64" rx="10" fill="#111827" stroke="#1f2937" stroke-width="1.5" />
+<text x="54" y="499" fill="#e2e8f0" font-size="13.5" font-weight="600">fast-unsafe: REJECTED_ACCURACY_DROP (Goodput +787.0%, Acc -25.0pp)  |  harness-opt: PASS (Goodput +1594.9%, Acc +16.7pp)</text>
+<text x="54" y="521" fill="#64748b" font-size="12">Generated by llm-goodput-check (Python stdlib, zero dependencies) — Agree on the accuracy floor BEFORE tuning latency.</text>
+</svg>
